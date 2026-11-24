@@ -1,0 +1,13 @@
+{
+  "itemGroup.bionomicsmod": "Example Mod Tab",
+  "block.bionomicsmod.example_block": "Example Block",
+  "item.bionomicsmod.example_item": "Example Item",
+
+  "bionomicsmod.configuration.title": "Bionomics Configs",
+  "bionomicsmod.configuration.section.bionomicsmod.common.toml": "Bionomics Configs",
+  "bionomicsmod.configuration.section.bionomicsmod.common.toml.title": "Bionomics Configs",
+  "bionomicsmod.configuration.items": "Item List",
+  "bionomicsmod.configuration.logDirtBlock": "Log Dirt Block",
+  "bionomicsmod.configuration.magicNumberIntroduction": "Magic Number Text",
+  "bionomicsmod.configuration.magicNumber": "Magic Number"
+}
