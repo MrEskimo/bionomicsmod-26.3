@@ -28,6 +28,11 @@ public class ModBlockLootTableProvider extends BlockLootSubProvider {
         var enchantments = output.lookup(Registries.ENCHANTMENT);
 
         dropSelf(ModBlocks.BLOCK_OF_SMILE.get());
+        dropSelf(ModBlocks.ORANGE_MOSS.get());
+        dropSelf(ModBlocks.RED_MOSS.get());
+        dropSelf(ModBlocks.YELLOW_MOSS.get());
+        dropSelf(ModBlocks.BANDED_IRON.get());
+
 
     }
 

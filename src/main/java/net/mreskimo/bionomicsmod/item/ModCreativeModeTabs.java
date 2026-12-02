@@ -15,13 +15,19 @@ public class ModCreativeModeTabs {
     public static final DeferredRegister<CreativeModeTab> CREATIVE_MODE_TAB =
             DeferredRegister.create(Registries.CREATIVE_MODE_TAB, Bionomics.MOD_ID);
 
-    public static final Supplier<CreativeModeTab> END_STUFF = CREATIVE_MODE_TAB.register("end_stuff",
+    public static final Supplier<CreativeModeTab> ECOLOGY = CREATIVE_MODE_TAB.register("ecology",
             () -> CreativeModeTab.builder().icon(() -> new ItemStack(ModItems.SMILE.get()))
-                    .title(Component.translatable("creativetab.voiditemod.end_stuff"))
+                    .title(Component.translatable("creativetab.bionomics.ecology"))
                     .displayItems((itemDisplayParameters, output) -> {
-                        output.accept(ModBlocks.BLOCK_OF_SMILE.get());
+                        //output.accept(ModBlocks.BLOCK_OF_SMILE.get());
 
-                        output.accept(ModItems.SMILE.get());
+                        output.accept(ModBlocks.RED_MOSS.get());
+                        output.accept(ModBlocks.YELLOW_MOSS.get());
+                        output.accept(ModBlocks.ORANGE_MOSS.get());
+
+                        output.accept(ModBlocks.BANDED_IRON.get());
+
+                        //output.accept(ModItems.SMILE.get());
 
 
 

@@ -1,13 +1,12 @@
 {
-  "itemGroup.bionomicsmod": "Example Mod Tab",
-  "block.bionomicsmod.example_block": "Example Block",
-  "item.bionomicsmod.example_item": "Example Item",
+  "creativetab.bionomics.ecology": "Ecological Blocks",
 
-  "bionomicsmod.configuration.title": "Bionomics Configs",
-  "bionomicsmod.configuration.section.bionomicsmod.common.toml": "Bionomics Configs",
-  "bionomicsmod.configuration.section.bionomicsmod.common.toml.title": "Bionomics Configs",
-  "bionomicsmod.configuration.items": "Item List",
-  "bionomicsmod.configuration.logDirtBlock": "Log Dirt Block",
-  "bionomicsmod.configuration.magicNumberIntroduction": "Magic Number Text",
-  "bionomicsmod.configuration.magicNumber": "Magic Number"
+  "block.bionomicsmod.block_of_smile": "Block Of Smile",
+  "item.bionomicsmod.smile": "Smile",
+
+  "block.bionomicsmod.red_moss": "Red Moss",
+  "block.bionomicsmod.yellow_moss": "Yellow Moss",
+  "block.bionomicsmod.orange_moss": "Orange Moss",
+
+  "block.bionomicsmod.banded_iron": "Banded Iron Ore"
 }

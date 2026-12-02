@@ -30,8 +30,16 @@ public class ModBlocks {
                     .strength(1f).requiresCorrectToolForDrops().sound(SoundType.BASALT)));
 
     public static final DeferredBlock<Block> ORANGE_MOSS = registerBlock("orange_moss",
-            properties -> new Block());
+            properties -> new Block(properties.strength(1f)));
 
+    public static final DeferredBlock<Block> YELLOW_MOSS = registerBlock("yellow_moss",
+            properties -> new Block(properties.strength(1f)));
+
+    public static final DeferredBlock<Block> RED_MOSS = registerBlock("red_moss",
+            properties -> new Block(properties.strength(1f)));
+
+    public static final DeferredBlock<Block> BANDED_IRON = registerBlock("banded_iron",
+            properties -> new Block(properties.strength(1f)));
 
     public static ResourceKey<Block> getRK(Block block) {
         return BuiltInRegistries.BLOCK.getResourceKey(block).get();

@@ -59,6 +59,10 @@ public class ModModelProvider extends ModelProvider {
         /* BLOCKS */
         // blockModels.createTrivialCube(ModBlocks.AZURITE_BLOCK.get());
         blockModels.createTrivialCube(ModBlocks.BLOCK_OF_SMILE.get());
+        blockModels.createTrivialCube(ModBlocks.ORANGE_MOSS.get());
+        blockModels.createTrivialCube(ModBlocks.RED_MOSS.get());
+        blockModels.createTrivialCube(ModBlocks.YELLOW_MOSS.get());
+        blockModels.createTrivialCube(ModBlocks.BANDED_IRON.get());
 /*
         blockModels.family(ModBlocks.AZURITE_BLOCK.get())
                 .stairs(ModBlocks.AZURITE_STAIRS.get())
