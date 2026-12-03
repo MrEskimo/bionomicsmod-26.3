@@ -33,6 +33,9 @@ public class ModBlockLootTableProvider extends BlockLootSubProvider {
         dropSelf(ModBlocks.YELLOW_MOSS.get());
         dropSelf(ModBlocks.BANDED_IRON.get());
 
+        dropWhenSilkTouch(ModBlocks.WHITE_ICE.get());
+
+
 
     }
 

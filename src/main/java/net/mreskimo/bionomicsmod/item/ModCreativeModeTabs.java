@@ -16,7 +16,8 @@ public class ModCreativeModeTabs {
             DeferredRegister.create(Registries.CREATIVE_MODE_TAB, Bionomics.MOD_ID);
 
     public static final Supplier<CreativeModeTab> ECOLOGY = CREATIVE_MODE_TAB.register("ecology",
-            () -> CreativeModeTab.builder().icon(() -> new ItemStack(ModItems.SMILE.get()))
+            () -> CreativeModeTab.builder()
+                    .icon(ModBlocks.BANDED_IRON.get().asItem()::getDefaultInstance)
                     .title(Component.translatable("creativetab.bionomics.ecology"))
                     .displayItems((itemDisplayParameters, output) -> {
                         //output.accept(ModBlocks.BLOCK_OF_SMILE.get());
@@ -26,6 +27,8 @@ public class ModCreativeModeTabs {
                         output.accept(ModBlocks.ORANGE_MOSS.get());
 
                         output.accept(ModBlocks.BANDED_IRON.get());
+
+                        output.accept(ModBlocks.WHITE_ICE.get());
 
                         //output.accept(ModItems.SMILE.get());
 

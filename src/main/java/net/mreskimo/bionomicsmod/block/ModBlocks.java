@@ -41,6 +41,9 @@ public class ModBlocks {
     public static final DeferredBlock<Block> BANDED_IRON = registerBlock("banded_iron",
             properties -> new Block(properties.strength(1f)));
 
+    public static final DeferredBlock<Block> WHITE_ICE = registerBlock("white_ice",
+            properties -> new Block(properties.strength(1f).friction(0.99999999999999999999999999999999999999999999999f)));
+
     public static ResourceKey<Block> getRK(Block block) {
         return BuiltInRegistries.BLOCK.getResourceKey(block).get();
     }
